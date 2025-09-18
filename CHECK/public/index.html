@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dama Game - 3D with Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>DAMARKY 3D</h1>
+
+  <div class="controls">
+    <input type="text" id="redName" placeholder="Enter Red Player">
+    <input type="text" id="blackName" placeholder="Enter Black Player">
+    <button id="startBtn" onclick="startGame()">Start</button>
+    <button id="playAgainBtn" onclick="playAgain()" disabled>Play Again</button>
+    <button onclick="showDashboard()">Dashboard</button>
+  </div>
+
+  <div class="scoreboard">
+    <div class="red-score">🔴 <span id="redLabel">Red</span>: <span id="redScore">0</span></div>
+    <div class="black-score">⚫ <span id="blackLabel">Black</span>: <span id="blackScore">0</span></div>
+  </div>
+
+  <div class="board" id="board"></div>
+  <div class="message" id="message"></div>
+  <div class="timer">⏱ Game Time: <span id="timer">00:00</span></div>
+  <div class="turn-timer">⏳ Turn Timer: <span id="turnTimer">30</span> s</div>
+
+  <div class="history">
+    <h2>📜 Previous Games</h2>
+    <ul id="historyList"></ul>
+  </div>
+
+  <div class="modal" id="dashboardModal">
+    <div class="modal-content">
+      <h2>🏆 Dashboard</h2>
+      <p id="dashboardText"></p>
+      <button onclick="closeDashboard()">Close</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
